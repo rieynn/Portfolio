@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerien Mae G. Lerasan | Cyber-Blue Bento Portfolio</title>
+    <meta name="description" content="Personal portfolio of Gerien Mae G. Lerasan — BSIT Student at Davao del Sur State College, Web Developer, and UI/UX Enthusiast.">
+
+    <!-- Google Fonts: Outfit (Headings) & Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Ambient Cyber-Blue Grid & Radial Glow Backdrop -->
+    <div class="cyber-backdrop" aria-hidden="true"></div>
+
+    <div class="dashboard-shell">
+        <!-- =====================================================
+             SLIM LEFT VERTICAL PILL NAVIGATION RAIL
+        ===================================================== -->
+        <aside class="rail-column" aria-label="Primary Navigation">
+            <nav class="pill-nav-rail">
+                <a href="#home" class="rail-brand" aria-label="Gerien Home" title="Gerien Lerasan">
+                    <span>G</span>
+                </a>
+
+                <div class="rail-divider" aria-hidden="true"></div>
+
+                <ul class="rail-links">
+                    <li>
+                        <a href="#home" class="rail-link active" data-target="home" aria-label="Home" title="Home">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3.2 3 10.4V20a1 1 0 0 0 1 1h5.5v-6h5v6H20a1 1 0 0 0 1-1v-9.6L12 3.2Z"/>
+                            </svg>
+                            <span class="rail-tooltip">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#skills" class="rail-link" data-target="skills" aria-label="My Skills" title="My Skills">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Zm0 10a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2Zm13-1h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z"/>
+                            </svg>
+                            <span class="rail-tooltip">Skills</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#projects" class="rail-link" data-target="projects" aria-label="My Portfolio" title="My Portfolio">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M3 5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5Zm11 0a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2V5ZM3 16a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3Zm9 0a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2v-3Z"/>
+                            </svg>
+                            <span class="rail-tooltip">Portfolio</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#certificates" class="rail-link" data-target="certificates" aria-label="Certificates" title="Certificates">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2a6 6 0 0 0-4 10.47V22l4-2.25L16 22v-9.53A6 6 0 0 0 12 2Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm-2 9.65a5.96 5.96 0 0 0 4 0v5.01l-2-1.12-2 1.12v-5.01Z"/>
+                            </svg>
+                            <span class="rail-tooltip">Certificates</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#media" class="rail-link" data-target="media" aria-label="Extracurricular Activities and Media" title="Extracurricular &amp; Media">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 3h14v2h2a1 1 0 0 1 1 1v3a4 4 0 0 1-3.19 3.92A6 6 0 0 1 13 15.92V19h4v2H7v-2h4v-3.08a6 6 0 0 1-5.81-3.01A4 4 0 0 1 2 9V6a1 1 0 0 1 1-1h2V3Zm0 4H4v2a2 2 0 0 0 1.44 1.92A6.04 6.04 0 0 1 5 9V7Zm14 0v2c0 .65-.11 1.3-.44 1.92A2 2 0 0 0 20 9V7h-1Z"/>
+                            </svg>
+                            <span class="rail-tooltip">Activities &amp; Media</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#education" class="rail-link" data-target="education" aria-label="Education" title="Education">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3Zm-7 9.18V16c0 2.21 3.13 4 7 4s7-1.79 7-4v-3.82l-7 3.82-7-3.82Z"/>
+                            </svg>
+                            <span class="rail-tooltip">Education</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="rail-link" data-target="contact" aria-label="Connect" title="Connect">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5 8-5V7H4Zm16 10V9.7l-7.47 4.67a1 1 0 0 1-1.06 0L4 9.7V17h16Z"/>
+                            </svg>
+                            <span class="rail-tooltip">Connect</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="rail-divider" aria-hidden="true"></div>
+
+                <button type="button" class="rail-theme-btn" id="theme-toggle-btn" aria-label="Toggle light or dark theme" title="Switch to Light Theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1Zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1ZM4.93 4.93a1 1 0 0 1 1.41 0l1.42 1.41a1 1 0 1 1-1.42 1.42L4.93 6.34a1 1 0 0 1 0-1.41Zm11.31 11.31a1 1 0 0 1 1.42 0l1.41 1.42a1 1 0 1 1-1.41 1.41l-1.42-1.41a1 1 0 0 1 0-1.42ZM2 12a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1Zm16 0a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2h-2a1 1 0 0 1-1-1ZM6.34 17.66a1 1 0 0 1 0 1.41l-1.41 1.42a1 1 0 1 1-1.42-1.42l1.42-1.41a1 1 0 0 1 1.41 0Zm11.32-11.32a1 1 0 0 1 0-1.41l1.41-1.42a1 1 0 1 1 1.42 1.42l-1.42 1.41a1 1 0 0 1-1.41 0Z"/>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.74 14.12A8.5 8.5 0 0 1 9.88 3.26a1 1 0 0 0-1.22-1.22A10 10 0 1 0 21.96 15.34a1 1 0 0 0-1.22-1.22Z"/>
+                    </svg>
+                    <span class="rail-tooltip" id="theme-tooltip">Light Mode</span>
+                </button>
+            </nav>
+        </aside>
+
+        <!-- =====================================================
+             MAIN BENTO DASHBOARD CONTENT
+        ===================================================== -->
+        <main class="bento-main">
+            <!-- 1. HERO PANEL (#home) -->
+            <section id="home" class="bento-panel hero-panel">
+                <div class="panel-topbar">
+                    <span class="status-pill">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        BSIT · DSSC · Available for Projects
+                    </span>
+                </div>
+
+                <div class="hero-center">
+                    <div class="avatar-ring">
+                        <div class="avatar-glow" aria-hidden="true"></div>
+                        <img src="images/GERIEN LERASAN.jpg" alt="Gerien Mae G. Lerasan" class="hero-avatar">
+                    </div>
+
+                    <h1 class="hero-heading">
+                        Hi, I'm <span class="cyan-highlight">Gerien</span>
+                    </h1>
+
+                    <p class="hero-typewriter-line" aria-live="polite">
+                        <span>I'm a&nbsp;</span>
+                        <span id="typewriter" class="typewriter-text">Web Developer</span>
+                        <span class="typewriter-cursor" aria-hidden="true">|</span>
+                    </p>
+
+                    <p class="hero-bio">
+                        IT student at <strong>Davao del Sur State College</strong> crafting clean web interfaces and structured database systems —
+                        <em>life is full of surprises, so make it fun and solve the error.</em>
+                    </p>
+
+                    <div class="hero-cta-row">
+                        <a href="#projects" class="btn-primary-cyan">
+                            <span>View My Work</span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 12h12.17l-4.58-4.59L14 6l7 7-7 7-1.41-1.41L17.17 13H5v-1Z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:gerienlerasan1027@gmail.com?subject=CV%20Request%20-%20Gerien%20Lerasan" class="btn-outline-cyan">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 9h-4V3H9v6H5l7 7 7-7ZM5 18v2h14v-2H5Z"/>
+                            </svg>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. TWO-COLUMN ROW: MY SKILLS (#skills) & MY PORTFOLIO (#projects) -->
+            <div class="bento-two-col bento-row-skills-projects">
+                <!-- MY SKILLS PANEL -->
+                <section id="skills" class="bento-panel skills-panel">
+                    <div class="panel-header">
+                        <span class="panel-eyebrow">Core Stack</span>
+                        <h2 class="panel-title">My <span class="cyan-highlight">Skills</span></h2>
+                        <p class="panel-intro">
+                            Hands-on proficiency across front-end interfaces, desktop Java applications, and normalized relational databases.
+                        </p>
+                    </div>
+
+                    <div class="skills-split">
+                        <!-- Left: Glowing Tech Badge Cluster -->
+                        <div class="tech-cluster" aria-label="Core Technologies">
+                            <div class="tech-cluster-core">
+                                <span class="cluster-badge badge-primary">HTML5</span>
+                                <span class="cluster-badge">CSS3</span>
+                                <span class="cluster-badge badge-primary">JS</span>
+                                <span class="cluster-badge">Java</span>
+                                <span class="cluster-badge badge-primary">Swing</span>
+                                <span class="cluster-badge">MySQL</span>
+                                <span class="cluster-badge">UI/UX</span>
+                            </div>
+                            <p class="cluster-caption">Full-cycle academic &amp; UI builds</p>
+                        </div>
+
+                        <!-- Right: Horizontal Progress Bars -->
+                        <div class="skills-bars">
+                            <div class="skill-row">
+                                <div class="skill-meta">
+                                    <span class="skill-name">HTML5 &amp; CSS3</span>
+                                    <span class="skill-pct">90%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 and CSS3 proficiency 90 percent">
+                                    <div class="skill-fill" style="--target-width: 90%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-row">
+                                <div class="skill-meta">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-pct">82%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 82 percent">
+                                    <div class="skill-fill" style="--target-width: 82%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-row">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Java &amp; Swing</span>
+                                    <span class="skill-pct">85%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Java and Swing proficiency 85 percent">
+                                    <div class="skill-fill" style="--target-width: 85%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-row">
+                                <div class="skill-meta">
+                                    <span class="skill-name">MySQL &amp; Databases</span>
+                                    <span class="skill-pct">88%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="MySQL and Databases proficiency 88 percent">
+                                    <div class="skill-fill" style="--target-width: 88%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MY PORTFOLIO PANEL -->
+                <section id="projects" class="bento-panel portfolio-panel">
+                    <div class="panel-header panel-header-inline">
+                        <div>
+                            <span class="panel-eyebrow">Selected Builds</span>
+                            <h2 class="panel-title">My <span class="cyan-highlight">Portfolio</span></h2>
+                        </div>
+                        <span class="count-pill">06 Projects</span>
+                    </div>
+
+                    <div class="portfolio-grid">
+                        <!-- 1. Student Info System -->
+                        <article class="project-card">
+                            <div class="project-thumb">
+                                <img src="images/SIS.jpg" alt="Student Info System preview" loading="lazy">
+                            </div>
+                            <div class="project-info">
+                                <h3 class="project-name">Student Info System</h3>
+                                <p class="project-tags">Java · MySQL</p>
+                            </div>
+                        </article>
+
+                        <!-- 2. Internship Tracker -->
+                        <article class="project-card">
+                            <div class="project-thumb">
+                                <img src="images/intern.jpg" alt="Internship Tracker preview" loading="lazy">
+                            </div>
+                            <div class="project-info">
+                                <h3 class="project-name">Internship Tracker</h3>
+                                <p class="project-tags">Java Swing · SQL</p>
+                            </div>
+                        </article>
+
+                        <!-- 3. Portfolio UI -->
+                        <article class="project-card">
+                            <div class="project-thumb">
+                                <img src="images/port.png" alt="Portfolio UI preview" loading="lazy">
+                            </div>
+                            <div class="project-info">
+                                <h3 class="project-name">Portfolio UI</h3>
+                                <p class="project-tags">HTML · CSS · JS</p>
+                            </div>
+                        </article>
+
+                        <!-- 4. Health Records -->
+                        <article class="project-card">
+                            <div class="project-thumb">
+                                <img src="images/health.jpg" alt="Health Records preview" loading="lazy">
+                            </div>
+                            <div class="project-info">
+                                <h3 class="project-name">Health Records</h3>
+                                <p class="project-tags">Info System · DB</p>
+                            </div>
+                        </article>
+
+                        <!-- 5. Responsive Web -->
+                        <article class="project-card">
+                            <div class="project-thumb">
+                                <img src="images/webport.png" alt="Responsive Web preview" loading="lazy">
+                            </div>
+                            <div class="project-info">
+                                <h3 class="project-name">Responsive Web</h3>
+                                <p class="project-tags">Layout · CSS Grid</p>
+                            </div>
+                        </article>
+
+                        <!-- 6. Database Schema -->
+                        <article class="project-card">
+                            <div class="project-thumb">
+                                <img src="images/sql.png" alt="Database Schema preview" loading="lazy">
+                            </div>
+                            <div class="project-info">
+                                <h3 class="project-name">Database Schema</h3>
+                                <p class="project-tags">ERD · MySQL</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+
+            <!-- 3. CERTIFICATES & ACHIEVEMENTS (#certificates) -->
+            <section id="certificates" class="bento-panel certificates-panel">
+                <div class="panel-header panel-header-inline">
+                    <div>
+                        <span class="panel-eyebrow">Credentials &amp; Milestones</span>
+                        <h2 class="panel-title">Certificates &amp; <span class="cyan-highlight">Achievements</span></h2>
+                        <p class="panel-intro">
+                            Verified coursework, technical trainings, and academic project recognitions in software and web development.
+                        </p>
+                    </div>
+                    <span class="count-pill">04 Highlights</span>
+                </div>
+
+                <div class="certificates-grid">
+                    <article class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-icon-badge" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 2a6 6 0 0 0-4 10.47V22l4-2.25L16 22v-9.53A6 6 0 0 0 12 2Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/>
+                                </svg>
+                            </span>
+                            <span class="cert-year-pill">Web Dev</span>
+                        </div>
+                        <h3 class="cert-title">Responsive Web Design &amp; UI</h3>
+                        <p class="cert-issuer">HTML5 · CSS3 · Modern Grid Systems</p>
+                        <p class="cert-desc">Completed structured front-end layout training covering semantic markup, Flexbox, CSS Grid, and mobile-first styling.</p>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-icon-badge" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 2a6 6 0 0 0-4 10.47V22l4-2.25L16 22v-9.53A6 6 0 0 0 12 2Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/>
+                                </svg>
+                            </span>
+                            <span class="cert-year-pill">Java Track</span>
+                        </div>
+                        <h3 class="cert-title">Object-Oriented Java &amp; Swing</h3>
+                        <p class="cert-issuer">Desktop Information Systems</p>
+                        <p class="cert-desc">Built event-driven desktop interfaces and CRUD workflows with NetBeans, Java Swing, and JDBC connectivity.</p>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-icon-badge" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 2a6 6 0 0 0-4 10.47V22l4-2.25L16 22v-9.53A6 6 0 0 0 12 2Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/>
+                                </svg>
+                            </span>
+                            <span class="cert-year-pill">Database</span>
+                        </div>
+                        <h3 class="cert-title">Relational Database &amp; SQL</h3>
+                        <p class="cert-issuer">MySQL · ERD &amp; Normalization</p>
+                        <p class="cert-desc">Designed normalized schemas, entity-relationship models, and multi-table queries for student and health record systems.</p>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-card-top">
+                            <span class="cert-icon-badge" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 2a6 6 0 0 0-4 10.47V22l4-2.25L16 22v-9.53A6 6 0 0 0 12 2Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/>
+                                </svg>
+                            </span>
+                            <span class="cert-year-pill">2024–Present</span>
+                        </div>
+                        <h3 class="cert-title">BSIT Academic Project Showcase</h3>
+                        <p class="cert-issuer">Davao del Sur State College</p>
+                        <p class="cert-desc">Presented practical academic builds including the Student Info System, Internship Tracker, and Health Records platform.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 4. EXTRACURRICULAR ACTIVITIES & MEDIA (#media) -->
+            <section id="media" class="bento-panel media-panel">
+                <div class="panel-header panel-header-inline">
+                    <div>
+                        <span class="panel-eyebrow">Campus Life &amp; Showcase</span>
+                        <h2 class="panel-title">Extracurricular Activities &amp; <span class="cyan-highlight">Media</span></h2>
+                        <p class="panel-intro">
+                            Student tech involvement, creative focus playlists, and a short introduction clip.
+                        </p>
+                    </div>
+                    <span class="count-pill">Activities · Audio · Video</span>
+                </div>
+
+                <div class="media-bento-grid">
+                    <!-- Left Column: Extracurricular Activities + Featured Video -->
+                    <div class="media-left-col">
+                        <div class="activities-grid">
+                            <article class="activity-card">
+                                <span class="activity-tag">IT Community</span>
+                                <h3>Tech Peer Collaboration</h3>
+                                <p>Partnering with fellow BSIT students on debugging sessions, UI critiques, and system design reviews.</p>
+                            </article>
+
+                            <article class="activity-card">
+                                <span class="activity-tag">Creative Lab</span>
+                                <h3>UI Prototyping &amp; Digital Media</h3>
+                                <p>Experimenting with bento dashboard layouts, interactive JavaScript widgets, and short-form video edits.</p>
+                            </article>
+                        </div>
+
+                        <div class="media-video-card">
+                            <div class="media-card-head">
+                                <span class="code-badge">CLIP</span>
+                                <div>
+                                    <h3>Introduction Video</h3>
+                                    <p>Short personal showcase</p>
+                                </div>
+                            </div>
+                            <div class="video-frame">
+                                <video controls preload="metadata">
+                                    <source src="media/hi.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Focus Soundtrack Playlist -->
+                    <div class="media-playlist-card">
+                        <div class="media-card-head">
+                            <span class="code-badge">MIX</span>
+                            <div>
+                                <h3>Coding Focus Playlist</h3>
+                                <p>Tracks that keep the build energy steady</p>
+                            </div>
+                        </div>
+
+                        <div class="audio-track-list">
+                            <div class="audio-track">
+                                <div class="audio-meta">
+                                    <span class="track-num">01</span>
+                                    <div>
+                                        <h4>Come Inside Of My Heart</h4>
+                                        <p>IV OF SPADES</p>
+                                    </div>
+                                </div>
+                                <audio controls preload="metadata">
+                                    <source src="media/IV OF SPADES - Come Inside Of My Heart (Official Audio).mp3" type="audio/mpeg">
+                                    Your browser does not support the audio player.
+                                </audio>
+                            </div>
+
+                            <div class="audio-track">
+                                <div class="audio-meta">
+                                    <span class="track-num">02</span>
+                                    <div>
+                                        <h4>Soft</h4>
+                                        <p>LANY</p>
+                                    </div>
+                                </div>
+                                <audio controls preload="metadata">
+                                    <source src="media/LANY - Soft - Cakes & Eclairs (128k).mp3" type="audio/mpeg">
+                                    Your browser does not support the audio player.
+                                </audio>
+                            </div>
+
+                            <div class="audio-track">
+                                <div class="audio-meta">
+                                    <span class="track-num">03</span>
+                                    <div>
+                                        <h4>Prairies</h4>
+                                        <p>BoyWithUke ft. mxmtoon</p>
+                                    </div>
+                                </div>
+                                <audio controls preload="metadata">
+                                    <source src="media/BoyWithUke - Prairies (Lyrics) Ft. mxmtoon.mp3" type="audio/mpeg">
+                                    Your browser does not support the audio player.
+                                </audio>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. TWO-COLUMN ROW: EDUCATION (#education) & CONNECT (#contact) -->
+            <div class="bento-two-col bento-row-education-connect">
+                <!-- EDUCATION PANEL -->
+                <section id="education" class="bento-panel education-panel">
+                    <div class="panel-header">
+                        <span class="panel-eyebrow">Background</span>
+                        <h2 class="panel-title">Edu<span class="cyan-highlight">cation</span></h2>
+                    </div>
+
+                    <div class="education-columns">
+                        <!-- Sub-column 1: Academic -->
+                        <div class="edu-subcol">
+                            <h3 class="edu-subcol-title">Academic</h3>
+
+                            <div class="edu-card">
+                                <span class="edu-badge">2024–Present</span>
+                                <h4>BS in Information Technology</h4>
+                                <p class="edu-place">Davao del Sur State College</p>
+                                <p class="edu-note">Building foundations in software engineering, web technologies, and information systems.</p>
+                            </div>
+
+                            <div class="edu-card">
+                                <span class="edu-badge">Applied Practice</span>
+                                <h4>Web &amp; System Projects</h4>
+                                <p class="edu-place">Academic &amp; Practical Builds</p>
+                                <p class="edu-note">Student management, internship tracking, and health record platforms in Java and web tech.</p>
+                            </div>
+                        </div>
+
+                        <!-- Sub-column 2: Core Focus -->
+                        <div class="edu-subcol">
+                            <h3 class="edu-subcol-title">Core Focus</h3>
+
+                            <div class="edu-card">
+                                <span class="edu-badge">Data Layer</span>
+                                <h4>Relational Databases</h4>
+                                <p class="edu-place">ERD · Normalization · SQL</p>
+                                <p class="edu-note">Designing structured schemas, foreign-key integrity, and reliable CRUD queries in MySQL.</p>
+                            </div>
+
+                            <div class="edu-card">
+                                <span class="edu-badge">Interface Layer</span>
+                                <h4>Front-End &amp; UI Structure</h4>
+                                <p class="edu-place">Responsive Grids · Accessibility</p>
+                                <p class="edu-note">Crafting clean, modular layouts with modern CSS Grid, Flexbox, and interactive JS.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CONNECT PANEL -->
+                <section id="contact" class="bento-panel connect-panel">
+                    <div class="panel-header">
+                        <span class="panel-eyebrow">Reach Out</span>
+                        <h2 class="panel-title">Con<span class="cyan-highlight">nect</span></h2>
+                        <p class="panel-intro">
+                            Open to student collaborations, web UI projects, and learning opportunities.
+                        </p>
+                    </div>
+
+                    <div class="connect-list">
+                        <a href="mailto:gerienlerasan1027@gmail.com" class="connect-row">
+                            <span class="code-badge">MAIL</span>
+                            <span class="connect-details">
+                                <span class="connect-label">Email</span>
+                                <span class="connect-value">gerienlerasan1027@gmail.com</span>
+                            </span>
+                            <span class="connect-arrow" aria-hidden="true">↗</span>
+                        </a>
+
+                        <a href="https://www.instagram.com/rieeeynn?igsi=MXVrMGY0amJxeG9nbg==" target="_blank" rel="noopener noreferrer" class="connect-row">
+                            <span class="code-badge">IG</span>
+                            <span class="connect-details">
+                                <span class="connect-label">Instagram</span>
+                                <span class="connect-value">@rieeeynn</span>
+                            </span>
+                            <span class="connect-arrow" aria-hidden="true">↗</span>
+                        </a>
+
+                        <a href="https://www.facebook.com/share/1E1gZDSHtu/" target="_blank" rel="noopener noreferrer" class="connect-row">
+                            <span class="code-badge">FB</span>
+                            <span class="connect-details">
+                                <span class="connect-label">Facebook</span>
+                                <span class="connect-value">Gerien Mae Lerasan</span>
+                            </span>
+                            <span class="connect-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+
+                    <div class="connect-footer-meta">
+                        <span>Digos City, Davao del Sur</span>
+                        <span>·</span>
+                        <span>&copy; 2026 Gerien Lerasan</span>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bottom-Right Back to Top Button -->
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 5.41 5.7 11.7a1 1 0 0 1-1.4-1.42l7-7a1 1 0 0 1 1.4 0l7 7a1 1 0 0 1-1.4 1.42L13 6.41V20a1 1 0 1 1-2 0V5.41Z"/>
+        </svg>
+    </a>
+
+    <script>
+        // ----------------------------------------------------
+        // 1. Typewriter Effect ("Web Developer / IT Student / UI/UX Enthusiast")
+        // ----------------------------------------------------
+        (function initTypewriter() {
+            const phrases = [
+                'Web Developer',
+                'IT Student',
+                'UI/UX Enthusiast'
+            ];
+            const target = document.getElementById('typewriter');
+            if (!target) return;
+
+            let phraseIndex = 0;
+            let charIndex = phrases[0].length;
+            let isDeleting = true;
+
+            function tick() {
+                const current = phrases[phraseIndex];
+
+                if (isDeleting) {
+                    charIndex--;
+                    target.textContent = current.substring(0, charIndex);
+                } else {
+                    charIndex++;
+                    target.textContent = current.substring(0, charIndex);
+                }
+
+                let delay = isDeleting ? 55 : 105;
+
+                if (!isDeleting && charIndex === current.length) {
+                    delay = 1700;
+                    isDeleting = true;
+                } else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    phraseIndex = (phraseIndex + 1) % phrases.length;
+                    delay = 350;
+                }
+
+                setTimeout(tick, delay);
+            }
+
+            setTimeout(tick, 1400);
+        })();
+
+        // ----------------------------------------------------
+        // 2. Left Vertical Rail Active Scroll-Spy & Back-to-Top
+        // ----------------------------------------------------
+        (function initNavigation() {
+            const railLinks = Array.from(document.querySelectorAll('.rail-link'));
+            const sections = Array.from(document.querySelectorAll('section[id]'));
+            const backToTop = document.getElementById('back-to-top');
+            const visibleRatios = new Map();
+            let clickLockUntil = 0;
+
+            function setActiveLink(id) {
+                railLinks.forEach((link) => {
+                    link.classList.toggle('active', link.dataset.target === id);
+                });
+            }
+
+            railLinks.forEach((link) => {
+                link.addEventListener('click', () => {
+                    const targetId = link.dataset.target;
+                    if (targetId) {
+                        clickLockUntil = Date.now() + 700;
+                        setActiveLink(targetId);
+                    }
+                });
+            });
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            visibleRatios.set(entry.target.id, entry.intersectionRatio);
+                        } else {
+                            visibleRatios.delete(entry.target.id);
+                        }
+                    });
+
+                    if (Date.now() < clickLockUntil) return;
+
+                    const scrollY = window.scrollY || window.pageYOffset;
+                    if (window.innerHeight + scrollY >= document.documentElement.scrollHeight - 24) {
+                        setActiveLink('contact');
+                        return;
+                    }
+
+                    let bestId = null;
+                    let bestRatio = -1;
+                    sections.forEach((sec) => {
+                        const ratio = visibleRatios.get(sec.id);
+                        if (ratio !== undefined && ratio > bestRatio) {
+                            bestRatio = ratio;
+                            bestId = sec.id;
+                        }
+                    });
+
+                    if (bestId) {
+                        setActiveLink(bestId);
+                    }
+                }, {
+                    rootMargin: '-15% 0px -35% 0px',
+                    threshold: [0.1, 0.25, 0.5, 0.75]
+                });
+
+                sections.forEach((sec) => observer.observe(sec));
+            }
+
+            function updateOnScroll() {
+                const scrollY = window.scrollY || window.pageYOffset;
+
+                if (backToTop) {
+                    backToTop.classList.toggle('visible', scrollY > 260);
+                }
+
+                if (!('IntersectionObserver' in window) && Date.now() >= clickLockUntil) {
+                    let activeId = 'home';
+                    const viewportTrigger = scrollY + 180;
+                    sections.forEach((sec) => {
+                        const top = sec.getBoundingClientRect().top + scrollY;
+                        if (viewportTrigger >= top) {
+                            activeId = sec.id;
+                        }
+                    });
+                    if (window.innerHeight + scrollY >= document.documentElement.scrollHeight - 40) {
+                        activeId = 'contact';
+                    }
+                    setActiveLink(activeId);
+                }
+            }
+
+            window.addEventListener('scroll', updateOnScroll, { passive: true });
+            updateOnScroll();
+        })();
+
+        // ----------------------------------------------------
+        // 3. Dark / Light Theme Toggle
+        // ----------------------------------------------------
+        (function initThemeToggle() {
+            const root = document.documentElement;
+            const railToggle = document.getElementById('theme-toggle-btn');
+            const railTooltip = document.getElementById('theme-tooltip');
+
+            function applyTheme(theme) {
+                root.setAttribute('data-theme', theme);
+                try {
+                    localStorage.setItem('gerien-bento-theme', theme);
+                } catch (e) {
+                    // Ignore storage restrictions
+                }
+
+                const isLight = theme === 'light';
+                if (railTooltip) {
+                    railTooltip.textContent = isLight ? 'Dark Mode' : 'Light Mode';
+                }
+                if (railToggle) {
+                    railToggle.setAttribute('title', isLight ? 'Switch to Dark Theme' : 'Switch to Light Theme');
+                }
+            }
+
+            function toggleTheme() {
+                const current = root.getAttribute('data-theme') || 'dark';
+                applyTheme(current === 'dark' ? 'light' : 'dark');
+            }
+
+            let saved = 'dark';
+            try {
+                saved = localStorage.getItem('gerien-bento-theme') || 'dark';
+            } catch (e) {
+                saved = 'dark';
+            }
+
+            applyTheme(saved);
+
+            if (railToggle) railToggle.addEventListener('click', toggleTheme);
+        })();
+    </script>
+</body>
+
+</html>
