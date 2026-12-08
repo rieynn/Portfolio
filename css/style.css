@@ -343,7 +343,7 @@ img {
 }
 
 .bento-row-education-connect {
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
 }
 
 /* Shared Panel Headers */
@@ -612,7 +612,8 @@ img {
 .skills-panel {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 18px;
 }
 
 .skills-split {
@@ -620,6 +621,7 @@ img {
     grid-template-columns: 0.82fr 1.18fr;
     gap: 20px;
     align-items: center;
+    margin: auto 0;
 }
 
 /* Glowing Tech Badge Cluster */
@@ -738,16 +740,17 @@ img {
 }
 
 /* ==========================================================================
-   2B. MY PORTFOLIO PANEL (#projects) - 3x2 GRID
+   2B. MY PORTFOLIO PANEL (#projects) - 6 COMPACT + 2 FEATURED CARDS
    ========================================================================== */
 
 .portfolio-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 14px;
 }
 
 .project-card {
+    grid-column: span 2;
     background: var(--bg-subcard);
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-card);
@@ -755,6 +758,10 @@ img {
     display: flex;
     flex-direction: column;
     transition: transform 0.25s var(--ease), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card-featured {
+    grid-column: span 3;
 }
 
 .project-card:hover {
@@ -781,8 +788,60 @@ img {
     transform: scale(1.06);
 }
 
+.project-thumb-placeholder {
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(circle at 50% 35%, rgba(34, 211, 238, 0.18) 0%, transparent 65%),
+        linear-gradient(145deg, var(--bg-panel) 0%, var(--bg-outer) 100%);
+    position: relative;
+}
+
+.thumb-placeholder-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: var(--cyan);
+    text-align: center;
+    padding: 12px;
+    transition: transform 0.3s var(--ease);
+}
+
+.project-card:hover .thumb-placeholder-inner {
+    transform: scale(1.04);
+}
+
+.thumb-placeholder-inner svg {
+    width: 30px;
+    height: 30px;
+    fill: currentColor;
+    filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.4));
+}
+
+.thumb-placeholder-inner span {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan-soft);
+}
+
+[data-theme="light"] .thumb-placeholder-inner span {
+    color: var(--cyan-deep);
+}
+
 .project-info {
     padding: 11px 12px 12px;
+}
+
+.project-info-featured {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
 }
 
 .project-name {
@@ -792,10 +851,75 @@ img {
     margin-bottom: 3px;
 }
 
+.project-info-featured .project-name {
+    font-size: 0.98rem;
+    margin-bottom: 0;
+}
+
 .project-tags {
     font-size: 0.74rem;
     font-weight: 600;
     color: var(--cyan);
+}
+
+.project-desc {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.project-tech-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+    padding-top: 2px;
+}
+
+.tech-pill {
+    padding: 3px 9px;
+    border-radius: var(--radius-pill);
+    background: var(--bg-badge);
+    border: 1px solid var(--border-subtle);
+    color: var(--cyan);
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.btn-live-project {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 4px;
+    padding: 8px 14px;
+    border-radius: var(--radius-pill);
+    background: var(--bg-panel);
+    border: 1px solid var(--border-hover);
+    color: var(--cyan);
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.btn-live-project svg {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+}
+
+.btn-live-project:hover {
+    background: var(--grad-accent);
+    border-color: transparent;
+    color: #031222;
+    box-shadow: var(--glow-cyan-sm);
+    transform: translateY(-1px);
+}
+
+[data-theme="light"] .btn-live-project:hover {
+    color: #ffffff;
 }
 
 /* ==========================================================================
@@ -903,7 +1027,7 @@ img {
 
 .activities-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: 14px;
 }
 
@@ -1042,9 +1166,14 @@ img {
    3A. EDUCATION PANEL (#education)
    ========================================================================== */
 
+.education-panel {
+    display: flex;
+    flex-direction: column;
+}
+
 .education-columns {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: 16px;
 }
 
@@ -1356,6 +1485,11 @@ img {
 
     .portfolio-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-card,
+    .project-card-featured {
+        grid-column: span 1;
     }
 
     .back-to-top {
